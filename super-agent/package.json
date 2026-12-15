@@ -16,7 +16,7 @@
     "express": "^4.21.0"
   },
   "devDependencies": {
-    "@open-resource-discovery/specification": "^1.17.1",
+    "@open-resource-discovery/specification": "^1.17.3",
     "@types/express": "^5.0.0",
     "@types/node": "^22.0.0",
     "ajv": "^8.20.0",
